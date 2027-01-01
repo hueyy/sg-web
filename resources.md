@@ -103,6 +103,7 @@
 
 - [Kiasu Parents](https://www.kiasuparents.com/kiasu)
 - [SGExams](https://exams.sg)
+- [SureBo P1 Planner](https://surebo-p1.pages.dev) - free planner and ballot calculator for Primary 1 registration under the 2027 rules; not an MOE site
 
 ### Social / Cultural
 
@@ -217,6 +218,7 @@ Also see [the Food section in the COVID-19 section](covid.md#food).
 - [HDB BTO Bookmarklet](https://darensin01.github.io/2021/01/13/bto-bookmarklet) - conveniently check the price and size of HDB BTO units
 - [keylocation.sg](https://keylocation.sg) - condo research tool
 - [sgp.fyi](https://sgp.fyi/) - an easy way to query Singapore's public housing transactions; discover long term price trends for HDB units
+- [SureBo Reno Check](https://surebo-reno.pages.dev) - free tool that checks renovation quotation lines against published Singapore price ranges
 
 ## Job Search
 
